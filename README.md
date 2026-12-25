@@ -302,7 +302,7 @@
 <br/><br/>
 
 <a href="https://github.com/reginaldalfret">
-  <img src="https://streak-stats.demolab.com/?user=reginaldalfret&theme=radical&hide_border=true&background=0D1117" alt="Reginald Alfret V's GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=reginaldalfret&theme=radical&hide_border=true&background=0D1117&v=20261225" alt="Reginald Alfret V's GitHub Streak" />
 </a>
 
 </div>
